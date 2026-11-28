@@ -126,5 +126,3 @@ python scripts/package_final_submission.py --midterm-slides /path/to/original_mi
 The upstream checksum manifest disagrees with the two original JSON files. All three CSV digests match. Original inputs and the original manifest are preserved; `SHA256SUMS.verified` and `results/upstream_checksum_audit.json` document the actual values. The three original empty-solver assertions were replaced with implemented-behavior checks, while all original data/generator checks remain.
 
 The primary evaluation uses fixed supplied parameters and known noise weights. It establishes synthetic behavior, not real-campus reliability, calibrated risk, or safety. Duration, timetables, and correlated sensor faults can violate model assumptions. The brief-spike case recovers only two of five HIGH timestamps despite strong overall accuracy.
-
-Contribution percentages and AI assistance are recorded in the report appendices. See `HUONG_DAN_VI.md` for Vietnamese setup and defense preparation.
