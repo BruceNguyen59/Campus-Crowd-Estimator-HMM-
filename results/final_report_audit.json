@@ -1,0 +1,223 @@
+{
+  "prefix": "66FIT3AIN-TT02_G04_P06",
+  "intended_main_body_pages": 15,
+  "planned_front_pages": 3,
+  "planned_total_pages": 21,
+  "headings": [
+    [
+      "1  Introduction and Problem Definition",
+      1,
+      1,
+      "h_1"
+    ],
+    [
+      "1.1  Context and Motivation",
+      2,
+      1,
+      "h_2"
+    ],
+    [
+      "1.2  Problem Statement",
+      2,
+      1,
+      "h_3"
+    ],
+    [
+      "1.3  Objectives and Contributions",
+      2,
+      2,
+      "h_4"
+    ],
+    [
+      "2  AI Background and Formal Formulation",
+      1,
+      3,
+      "h_5"
+    ],
+    [
+      "2.1  Formal Problem Formulation",
+      2,
+      3,
+      "h_6"
+    ],
+    [
+      "2.2  Selected Method",
+      2,
+      4,
+      "h_7"
+    ],
+    [
+      "2.3  Baseline and Related Work",
+      2,
+      5,
+      "h_8"
+    ],
+    [
+      "3  System Architecture and Algorithm Design",
+      1,
+      6,
+      "h_9"
+    ],
+    [
+      "3.1  User Flow",
+      2,
+      6,
+      "h_10"
+    ],
+    [
+      "3.2  System Overview",
+      2,
+      8,
+      "h_11"
+    ],
+    [
+      "3.3  Algorithm Design",
+      2,
+      9,
+      "h_12"
+    ],
+    [
+      "3.4  Implementation and Design Decisions",
+      2,
+      9,
+      "h_13"
+    ],
+    [
+      "4  Experimental Methodology and Results",
+      1,
+      10,
+      "h_14"
+    ],
+    [
+      "4.1  Experimental Setup",
+      2,
+      10,
+      "h_15"
+    ],
+    [
+      "4.2  Evaluation Metrics",
+      2,
+      11,
+      "h_16"
+    ],
+    [
+      "4.3  Results",
+      2,
+      11,
+      "h_17"
+    ],
+    [
+      "4.4  Discussion",
+      2,
+      12,
+      "h_18"
+    ],
+    [
+      "5  Scenario Evaluation and Failure Analysis",
+      1,
+      13,
+      "h_19"
+    ],
+    [
+      "5.1  Scenario Results",
+      2,
+      13,
+      "h_20"
+    ],
+    [
+      "5.2  Failure Analysis",
+      2,
+      14,
+      "h_21"
+    ],
+    [
+      "5.3  Improvement over the Midterm",
+      2,
+      14,
+      "h_22"
+    ],
+    [
+      "6  Limitations, Ethics and Conclusion",
+      1,
+      15,
+      "h_23"
+    ],
+    [
+      "6.1  Limitations and Future Work",
+      2,
+      15,
+      "h_24"
+    ],
+    [
+      "6.2  Ethical Considerations",
+      2,
+      15,
+      "h_25"
+    ],
+    [
+      "6.3  Conclusion",
+      2,
+      15,
+      "h_26"
+    ],
+    [
+      "References",
+      1,
+      16,
+      "h_27"
+    ],
+    [
+      "Appendix A  Reproducibility",
+      1,
+      17,
+      "h_28"
+    ],
+    [
+      "Appendix B  Member Contributions",
+      1,
+      18,
+      "h_29"
+    ],
+    [
+      "Appendix C  Use of Generative AI Tools",
+      1,
+      18,
+      "h_30"
+    ]
+  ],
+  "member_percentages": [
+    40,
+    30,
+    30
+  ],
+  "output": "66FIT3AIN-TT02_G04_P06_report.docx",
+  "browser_validation": {
+    "browser_version": "158.0.8127.0",
+    "play_initial": " 1 / 200 ",
+    "play_advanced": " 4 / 200 ",
+    "pause_stable": " 4 / 200 ",
+    "errors": [],
+    "screenshots": [
+      "ui_filtering.png",
+      "ui_evaluation.png",
+      "ui_sensor_bias.png"
+    ]
+  },
+  "template_cover_preserved": true,
+  "template_styles_preserved": true,
+  "template_sections_preserved": true,
+  "verified_total_pages": 21,
+  "verified_main_body_pages": 15,
+  "midterm_reference_slide": 14,
+  "midterm_original_preserved": true,
+  "template_format_verified": {
+    "styles_identical": true,
+    "logo_bytes_identical": true,
+    "cover_logo_position_identical": true,
+    "instructor_table_identical": true,
+    "page_dimensions_margins_borders_identical": true,
+    "body_tables_use_template_table_text": true,
+    "body_content_unchanged": true,
+    "all_pages_visually_reviewed": true
+  }
+}

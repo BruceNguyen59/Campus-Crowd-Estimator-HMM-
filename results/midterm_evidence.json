@@ -1,0 +1,13 @@
+{
+  "source_filename": "PRJ_06.pdf",
+  "source_sha256": "8050a42410a137b3be9e538e6fa7e7bb347cc7c6722f117cc93bf19beca64d6c",
+  "slide_count": 17,
+  "results_slide": 14,
+  "reported_viterbi_accuracy": {
+    "0.05": 0.82,
+    "0.15": 0.755,
+    "0.3": 0.665
+  },
+  "provided_on": "2026-11-28",
+  "identity_note": "Original presented PDF preserved byte for byte; no cover or other slide was added."
+}

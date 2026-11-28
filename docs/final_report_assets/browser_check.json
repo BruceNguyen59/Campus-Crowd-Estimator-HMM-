@@ -1,0 +1,12 @@
+{
+  "browser_version": "158.0.8127.0",
+  "play_initial": " 1 / 200 ",
+  "play_advanced": " 4 / 200 ",
+  "pause_stable": " 4 / 200 ",
+  "errors": [],
+  "screenshots": [
+    "ui_filtering.png",
+    "ui_evaluation.png",
+    "ui_sensor_bias.png"
+  ]
+}

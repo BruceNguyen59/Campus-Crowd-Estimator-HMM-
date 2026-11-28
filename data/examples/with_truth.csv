@@ -1,0 +1,8 @@
+step,hidden_state,observation
+0,LOW,LOW
+1,LOW,MEDIUM
+2,MEDIUM,MEDIUM
+3,HIGH,HIGH
+4,HIGH,LOW
+5,MEDIUM,MEDIUM
+6,LOW,LOW

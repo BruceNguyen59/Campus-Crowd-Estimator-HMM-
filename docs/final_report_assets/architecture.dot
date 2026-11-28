@@ -1,0 +1,14 @@
+digraph architecture {
+  rankdir=TB; graph [bgcolor=white,pad=.15,nodesep=.3,ranksep=.35];
+  node [shape=box,style=rounded,fontname="Times-Roman",fontsize=12,color=black];
+  edge [fontname="Times-Roman",fontsize=10];
+  input [label="Synthetic CSV and HMM configuration"];
+  validate [label="loader.py\nParse and validate"];
+  core [label="traffic_core.py\nForward, Backward, Viterbi"];
+  view [label="app.py\nBeliefs, timeline, playback"];
+  eval [label="evaluation.py\nMetrics after decoding"];
+  truth [label="Synthetic truth\nEvaluation only"];
+  input -> validate -> core -> view;
+  core -> eval [label="predictions"];
+  truth -> eval [style=dashed];
+}
