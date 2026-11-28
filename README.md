@@ -6,11 +6,13 @@
 
 Group members: Nguyễn Đỗ Đức Anh (2401240036, representative), Nguyễn Đức Minh Nhật (2401240047), and Đỗ Vũ Trí Hải (2401240035).
 
-Group GitHub repository: **not yet created / supplied**. Add the group's actual URL here and to `submission_metadata.json` before the official handoff. The [course starter repository](https://github.com/vinhnt21/ain-projects/tree/main/project-06-hmm-traffic) is the upstream source, not the group's repository. Source commit: `3ce4b438e9e1de0e887aa49f969376860ee422c3`.
+Group GitHub repository: [BruceNguyen59/Campus-Crowd-Estimator-HMM-](https://github.com/BruceNguyen59/Campus-Crowd-Estimator-HMM-).
+
+The [course starter repository](https://github.com/vinhnt21/ain-projects/tree/main/project-06-hmm-traffic) is the upstream source. Source commit: `3ce4b438e9e1de0e887aa49f969376860ee422c3`.
 
 ## Install and run (Python 3.11)
 
-Run these commands inside `code/`, where this README and `requirements.txt` are located.
+Run these commands in the directory containing this README and `requirements.txt`: `code/` in the submission ZIP, or the repository root when the source files are published there.
 
 Linux / macOS:
 
@@ -117,7 +119,7 @@ The supplied 17-slide Midterm PDF is included unchanged. Its slide 14 reports Vi
 python scripts/package_final_submission.py --midterm-slides /path/to/original_midterm.pdf
 ```
 
-`--allow-incomplete` can create a clearly marked working package while the actual Midterm PDF is missing. That package is not an official complete submission. No repository publication or academic submission is performed by the packager. The group GitHub URL is still pending. The supplied deck is preserved as presented; its first page lacks the course/class/group/member details requested in guide section 4.1, so that presentation-metadata issue remains for the group to resolve with its instructor.
+`--allow-incomplete` can create a clearly marked working package while the actual Midterm PDF is missing. That package is not an official complete submission. No repository publication or academic submission is performed by the packager. The group GitHub URL is recorded above and in `submission_metadata.json`. The supplied deck is preserved as presented; its first page lacks the course/class/group/member details requested in guide section 4.1, so that presentation-metadata issue remains for the group to resolve with its instructor.
 
 ## Integrity, limitations, and transparency
 
