@@ -1,0 +1,28 @@
+{
+  "class_code": "66FIT3AIN-TT02",
+  "group": 4,
+  "project": 6,
+  "members": [
+    {
+      "name": "Nguyễn Đỗ Đức Anh",
+      "student_id": "2401240036",
+      "contribution_percent": 40,
+      "tasks": "Shared project work"
+    },
+    {
+      "name": "Nguyễn Đức Minh Nhật",
+      "student_id": "2401240047",
+      "contribution_percent": 30,
+      "tasks": "Shared project work"
+    },
+    {
+      "name": "Đỗ Vũ Trí Hải",
+      "student_id": "2401240035",
+      "contribution_percent": 30,
+      "tasks": "Shared project work"
+    }
+  ],
+  "representative_student_id": "2401240036",
+  "github_url": null,
+  "midterm_slides_path": "../slides/66FIT3AIN-TT02_G04_P06_midterm_slides.pdf"
+}

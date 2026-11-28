@@ -1,0 +1,58 @@
+{
+  "source_repository": "https://github.com/vinhnt21/ain-projects",
+  "project_path": "project-06-hmm-traffic",
+  "source_commit": "3ce4b438e9e1de0e887aa49f969376860ee422c3",
+  "retrieved_date": "2026-11-28",
+  "scope": "Midterm AI Core and Final AI Product",
+  "author_display_name": "0xYOUN9",
+  "original_inputs": [
+    {
+      "path": "data/README.md",
+      "upstream_sha256": "0c48bd0c106d0ea7ebce170254e3f5ea089dcdccb64b1e3856bf6ab2d3a632f2",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "data/SHA256SUMS",
+      "upstream_sha256": "0b55a0ee64c4c22696fe06096905341b46ecb973ee75fcd61a82f0f5cff5fd86",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "data/hmm_config.json",
+      "upstream_sha256": "d6a983a2bec30286c291a52261c5719171747ee8d3c5d9d6e920834390b3e956",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "data/scenarios.json",
+      "upstream_sha256": "e2eb4d124d114c019289cc5efa36da217c68e3c0dd180ade292ba59eaf837cbd",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "data/sequence_len200_noise05_seed42.csv",
+      "upstream_sha256": "226722b05f07607a3b753fe0d5f1e8c3f9209f1b3a8c52f1116fe90f9e090179",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "data/sequence_len200_noise15_seed42.csv",
+      "upstream_sha256": "eba42fbb672865a12fb255b9ca673d3f8c62298f90890fc007759838be0c2a8c",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "data/sequence_len200_noise30_seed42.csv",
+      "upstream_sha256": "e494a679001bea63e6b188066266ac644920a34ac3edc3099d1e880621e375a3",
+      "preserved_byte_identically": true
+    },
+    {
+      "path": "scripts/generate_sequence.py",
+      "upstream_sha256": "d6f6b78fbdda46413f4cf9aa8f294bace64d06d219c53a091698b19ea5314cdc",
+      "preserved_byte_identically": true
+    }
+  ],
+  "known_upstream_issue": "Original SHA256SUMS disagrees with both original JSON files. Original CSV digests match.",
+  "license_note": "Upstream materials retain their original terms. No new license is imposed. Bundled IEEEtran.cls retains its license header.",
+  "remote_publication_performed": false,
+  "final_submission_prefix": "66FIT3AIN-TT02_G04_P06",
+  "final_report_format": "Supplied AIN Word template, 15 main-body pages",
+  "midterm_slides_policy": "Original supplied PRJ_06.pdf preserved byte for byte, 17 slides.",
+  "group_github_url": null,
+  "midterm_slides_sha256": "8050a42410a137b3be9e538e6fa7e7bb347cc7c6722f117cc93bf19beca64d6c"
+}
